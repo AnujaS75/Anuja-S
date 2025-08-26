@@ -343,7 +343,7 @@ int digit=String.valueOf(sum).length();
   double avg=sum/mark; 
 if(avg<=100 && avg>=90)
 {
-    System.out.println("grade A");
+    System.out.println("grade o");
 } 
 else if(avg>=90 && avg<=70)
 {
